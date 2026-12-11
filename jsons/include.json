@@ -1,0 +1,45 @@
+{
+  "status": "ok",
+  "version": 3,
+  "page": {
+    "title": "Welcome to Acme",
+    "description": "Everything you need in one place.",
+    "banner": {
+      "title": "Spring sale",
+      "subtitle": "Up to 30% off selected items",
+      "cta": {
+        "label": "Shop now",
+        "url": "/shop/spring"
+      }
+    },
+    "menu": [
+      { "id": "home", "label": "Home", "url": "/" },
+      {
+        "id": "products",
+        "label": "Products",
+        "url": "/products",
+        "children": [
+          { "id": "p1", "label": "Laptops", "url": "/products/laptops" },
+          { "id": "p2", "label": "Phones", "url": "/products/phones" }
+        ]
+      },
+      { "id": "contact", "label": "Contact us", "url": "/contact" }
+    ],
+    "tags": ["new", "featured", "limited offer"],
+    "overlay": {
+      "header": {
+        "title": "Sign in faster",
+        "modalSubhead": "Use a passkey instead of a password"
+      },
+      "footer": {
+        "note": "You can change this later in settings"
+      }
+    }
+  },
+  "meta": {
+    "title": "internal-title-do-not-translate",
+    "locale": "en-US",
+    "isActive": true,
+    "count": 42
+  }
+}
