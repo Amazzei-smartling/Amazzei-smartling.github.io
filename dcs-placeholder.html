@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>DCS Test</title>
+</head>
+<body>
+  <div id="container"></div>
+
+  <script>
+    // Inject the paragraph after the page has loaded
+    window.addEventListener('DOMContentLoaded', function () {
+      var p = document.createElement('p');
+      p.innerHTML ='<span translate="no">This is a no translate</span> This paragraph was injected by JavaScript.';
+      document.getElementById('container').appendChild(p);
+    });
+  </script>
+</body>
+</html>
