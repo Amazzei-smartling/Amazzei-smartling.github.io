@@ -11,7 +11,7 @@
     // Inject the paragraph after the page has loaded
     window.addEventListener('DOMContentLoaded', function () {
       var p = document.createElement('p');
-      p.innerHTML ='<span translate="no">This is a no translate</span> This paragraph was injected by JavaScript.';
+      p.innerHTML ='This paragraph <span translate="no">This is a no translate</span> was injected by JavaScript.';
       document.getElementById('container').appendChild(p);
     });
   </script>
