@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <title>DCS Test</title>
+  <!-- Blocks blob: workers (no blob: in worker-src); other directives stay unrestricted -->
+  <meta http-equiv="Content-Security-Policy" content="worker-src 'self'">
 </head>
 <body>
   <div id="container"></div>
@@ -13,6 +15,11 @@
       var p = document.createElement('p');
       p.innerHTML ='This paragraph <span translate="no">This is a no translate</span> was injected by JavaScript.';
       document.getElementById('container').appendChild(p);
+
+      // Second paragraph, different translatable and no-translate text
+      var p2 = document.createElement('p');
+      p2.innerHTML = 'Welcome back, <span translate="no">Smartling Demo</span> your session has started.';
+      document.getElementById('container').appendChild(p2);
     });
   </script>
 </body>
